@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Туры Бэки</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Размытый фон с флагом Грузии -->
+  <div class="bg-flag"></div>
+
+  <!-- Основной непрозрачный контейнер по центру -->
+  <main class="page-wrapper">
+
+    <!-- 1. ШАПКА -->
+    <header class="site-header">
+      <div class="header-left">
+        <img src="images/logo.jpeg" alt="Логотип Туры Бэки" class="logo-img" />
+      </div>
+
+      <div class="header-center">
+        <h1 data-i18n="siteTitle">ТУРЫ БЭКИ</h1>
+        <p data-i18n="siteSubtitle">Экскурсии и путешествия по Грузии</p>
+      </div>
+
+      <div class="header-right">
+        <div class="lang-switcher" aria-label="Выбор языка">
+          <button type="button" class="lang-btn active" data-lang="ru">РУ</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn" data-lang="ka">ქა</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <hr class="top-rule" />
+
+    <!-- 2. СПИСОК ТУРОВ -->
+    <section class="section tours-section">
+      <div class="section-heading">
+        <h2 data-i18n="toursTitle">НАШИ ТУРЫ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="tours-list">
+        <!-- Тур 1: фото слева, описание справа -->
+        <article class="tour-card">
+          <div class="tour-image">
+            <img src="images/tour_1.jpeg" alt="Тур 1" />
+          </div>
+          <div class="tour-content">
+            <h3 data-i18n="tour1Title">1. Казбеги и Военно-Грузинская дорога</h3>
+            <p data-i18n="tour1Desc">
+              Ананури, Гудаури, Гергети и панорамные виды Кавказских гор. Отличный маршрут на целый день с комфортными остановками для фото.
+            </p>
+            <a href="tour_1.html" class="btn-primary" data-i18n="detailsBtn">Подробнее</a>
+          </div>
+        </article>
+
+        <!-- Тур 2: описание слева, фото справа -->
+        <article class="tour-card reverse">
+          <div class="tour-image">
+            <img src="images/tour_2.jpeg" alt="Тур 2" />
+          </div>
+          <div class="tour-content">
+            <h3 data-i18n="tour2Title">2. Солнечная Кахетия — край вина</h3>
+            <p data-i18n="tour2Desc">
+              Сигнахи, монастырь Бодбе и Алазанская долина. Прогулка по старинным улочкам, дегустация домашнего вина и традиционная грузинская кухня.
+            </p>
+            <a href="tour_2.html" class="btn-primary" data-i18n="detailsBtn">Подробнее</a>
+          </div>
+        </article>
+
+        <!-- Тур 3: фото слева, описание справа -->
+        <article class="tour-card">
+          <div class="tour-image">
+            <img src="images/tour_3.jpeg" alt="Тур 3" />
+          </div>
+          <div class="tour-content">
+            <h3 data-i18n="tour3Title">3. Тайны Сванетии и древние башни</h3>
+            <p data-i18n="tour3Desc">
+              Местиа, Ушгули и знаменитые сванские башни среди заснеженных вершин. Настоящее горное приключение и чистейший воздух.
+            </p>
+            <a href="tour_3.html" class="btn-primary" data-i18n="detailsBtn">Подробнее</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. КОНТАКТЫ -->
+    <section class="section contacts-section">
+      <div class="section-heading">
+        <h2 data-i18n="contactsTitle">СВЯЗАТЬСЯ С НАМИ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="contacts-constellation">
+        <!-- Верхние кнопки -->
+        <a href="https://wa.me/995500000000" target="_blank" rel="noopener" class="contact-btn btn-wa c-wa">
+          <span class="btn-icon">✆</span> WhatsApp
+        </a>
+        <a href="https://t.me/beka_tours_test" target="_blank" rel="noopener" class="contact-btn btn-tg c-tg">
+          <span class="btn-icon">➤</span> Telegram
+        </a>
+
+        <!-- Центральная кнопка с номером -->
+        <a href="tel:+995500000000" class="contact-btn btn-phone c-phone">
+          <span class="btn-icon">☎</span> +995 5XX XX-XX-XX
+        </a>
+
+        <!-- Нижние кнопки -->
+        <a href="https://facebook.com/beka.tours.test" target="_blank" rel="noopener" class="contact-btn btn-fb c-fb">
+          <span class="btn-icon">f</span> Facebook
+        </a>
+        <a href="mailto:test@bekatours.ge" class="contact-btn btn-email c-email">
+          <span class="btn-icon">✉</span> Email
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. ТРАНСПОРТ -->
+    <section class="section transport-section">
+      <div class="transport-arch">
+        <!-- Декоративная дуга на фоне -->
+        <svg class="arch-line" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M 55 210 A 245 180 0 0 1 545 210" fill="none" stroke="#6c1c1e" stroke-width="2" />
+        </svg>
+
+        <div class="transport-item car-left">
+          <img src="images/car_1.jpeg" alt="Транспорт 1" />
+        </div>
+        <div class="transport-item car-center">
+          <img src="images/car_2.jpeg" alt="Транспорт 2" />
+        </div>
+        <div class="transport-item car-right">
+          <img src="images/car_3.jpeg" alt="Транспорт 3" />
+        </div>
+
+        <div class="transport-caption">
+          <h2 data-i18n="transportTitle">ТРАНСПОРТ ПОД<br />ЛЮБУЮ КОМПАНИЮ</h2>
+          <p data-i18n="transportSubtitle">Комфортные минивэны и автобусы с опытными гидами-водителями</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="site-footer">
+      <p data-i18n="footerText">© 2026 Туры Бэки — Все права защищены</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

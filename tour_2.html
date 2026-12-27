@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тур — Туры Бэки</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tour.css" />
+</head>
+<body data-tour="2">
+  <div class="bg-flag"></div>
+
+  <main class="page-wrapper">
+    <!-- 1. ЗАГОЛОВОК -->
+    <header class="site-header tour-header">
+      <div class="header-left">
+        <a href="index.html" class="back-btn" data-i18n="backBtn">← Назад</a>
+      </div>
+
+      <div class="header-center">
+        <h1 id="tour-title">ЗАГРУЗКА...</h1>
+        <p id="tour-subtitle"></p>
+      </div>
+
+      <div class="header-right">
+        <div class="lang-switcher" aria-label="Выбор языка">
+          <button type="button" class="lang-btn active" data-lang="ru">РУ</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn" data-lang="ka">ქა</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <hr class="top-rule" />
+
+    <!-- 2. НАШ ПУТЬ -->
+    <section class="section">
+      <div class="section-heading">
+        <h2 data-i18n="routeTitle">НАШ ПУТЬ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <p id="tour-destination" class="destination-text"></p>
+      <div id="route-stops" class="route-timeline"></div>
+    </section>
+
+    <!-- 3. ФОТО (ХАОТИЧНЫЙ СТОЛ + ПРОСМОТР КРУПНО) -->
+    <section class="section photos-section">
+      <div class="section-heading">
+        <h2 data-i18n="photosTitle">ФОТО С НАШИХ ТУРОВ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div id="photo-pile" class="photo-pile"></div>
+    </section>
+
+    <!-- 4. ЧАСТЫЕ ВОПРОСЫ -->
+    <section class="section">
+      <div class="section-heading">
+        <h2 data-i18n="faqTitle">ЧАСТЫЕ ВОПРОСЫ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+
+    <!-- 5. КОНТАКТЫ -->
+    <section class="section contacts-section">
+      <div class="section-heading">
+        <h2 data-i18n="contactsTitle">СВЯЗАТЬСЯ С НАМИ</h2>
+        <div class="ornament">
+          <span></span>
+          <span class="ornament-symbol">❦</span>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="contacts-constellation">
+        <a href="https://wa.me/995500000000" target="_blank" rel="noopener" class="contact-btn btn-wa c-wa">
+          <span class="btn-icon">✆</span> WhatsApp
+        </a>
+        <a href="https://t.me/beka_tours_test" target="_blank" rel="noopener" class="contact-btn btn-tg c-tg">
+          <span class="btn-icon">➤</span> Telegram
+        </a>
+        <a href="tel:+995500000000" class="contact-btn btn-phone c-phone">
+          <span class="btn-icon">☎</span> +995 5XX XX-XX-XX
+        </a>
+        <a href="https://facebook.com/beka.tours.test" target="_blank" rel="noopener" class="contact-btn btn-fb c-fb">
+          <span class="btn-icon">f</span> Facebook
+        </a>
+        <a href="mailto:test@bekatours.ge" class="contact-btn btn-email c-email">
+          <span class="btn-icon">✉</span> Email
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p data-i18n="footerText">© 2026 Туры Бэки — Все права защищены</p>
+    </footer>
+  </main>
+
+  <!-- Лайтбокс для просмотра фото крупно -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Закрыть">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script src="tour.js"></script>
+</body>
+</html>
